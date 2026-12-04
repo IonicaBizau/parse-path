@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Parses the input url.
 
 #### Params
-
 - **String** `url`: The input url.
 
 #### Return
