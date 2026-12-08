@@ -3,6 +3,7 @@
   "version": "7.1.1",
   "description": "Parse paths (local paths, urls: ssh/git/etc)",
   "main": "lib/index.js",
+  "types": "lib/index.d.ts",
   "directories": {
     "example": "example",
     "test": "test"
