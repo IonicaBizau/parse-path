@@ -72,7 +72,8 @@ console.log(parsePath("git+ssh://git@host.xz/path/name.git"))
 
 ## :memo: Documentation
 
-### `parsePath(url)`
+### `parsePath(url)` <sup><small><kbd>function</kbd></small></sup>
+
 Parses the input url.
 
 #### Params
@@ -80,6 +81,7 @@ Parses the input url.
 
 #### Return
 - **Object** An object containing the following fields:
+
    - `protocols` (Array): An array with the url protocols (usually it has one element).
    - `protocol` (String): The first protocol or `"file"`.
    - `port` (String): The domain port (default: `""`).
